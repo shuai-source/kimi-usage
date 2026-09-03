@@ -82,6 +82,7 @@ def show(data):
 
 
 if __name__ == '__main__':
+    print('正在查询 Kimi 用量，请稍候（约需几秒）...')
     data = fetch()
     if '--json' in sys.argv:
         print(json.dumps(data, ensure_ascii=False, indent=2))
